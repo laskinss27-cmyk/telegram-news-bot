@@ -1070,6 +1070,18 @@
       "photo_file_id": "AgACAgIAAyEGAAMBB811RAADk2sLBocLaJN_6ca9_WhjYUJW7mRwAALaK2sbm2ZYSMNOXVtpv-N0AQADAgADdwADPQQ",
       "review_message_id": 147,
       "created_at": "2026-11-28T16:51:19.585607+00:00"
+    },
+    {
+      "id": "6e71d7c6c1bae2cd",
+      "status": "pending",
+      "source": "Хабр — Умный дом",
+      "title": "История провала. Как мы делали линейку бюджетного «умного дома» для загородных домов",
+      "url": "https://habr.com/ru/articles/1112206",
+      "text": "<b>История провала. Как мы делали линейку бюджетного «умного дома» для загородных домов</b>\n\nМы начали с предпродажи под посёлок на 80 домов. Заказчик оплатил первую партию, и весной 2024-го мы установили первые приборы у него в доме. Всего он построил три дома, уже в другом посёлке. До стройки на 80 домов дело так и не дошло. Я Лев Ларин, инженер UMEC Space. Мы взялись за линейку для загородных домов осенью 2022-го, когда вокруг строились целые посёлки из недорогих каркасников. По ходу разработки застройщики предлагали установить наши приборы в демонстрационных домах.\n\nИсточник: Хабр — Умный дом\n<a href=\"https://habr.com/ru/articles/1112206\">Читать полностью</a>",
+      "image_url": "https://habrastorage.org/extt/a3/c4/be/a3c4be4d8eaa32176956c268f7805c8d.jpg",
+      "photo_file_id": "AgACAgIAAyEGAAMBB811RAADlGsPnWWn696voN8HwItcjahmvV0KAAK6IWsb9H2ASBOdo8hLxlzzAQADAgADdwADPQQ",
+      "review_message_id": 148,
+      "created_at": "2026-12-02T04:24:05.390276+00:00"
     }
   ]
 }
