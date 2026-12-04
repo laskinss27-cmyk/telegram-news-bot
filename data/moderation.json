@@ -1094,6 +1094,30 @@
       "photo_file_id": "AgACAgIAAyEGAAMBB811RAADlWsSVbsglInogTv8yjm5S5LqxtGaAAJ9JWsb8viRSLynLdDscnlSAQADAgADeQADPQQ",
       "review_message_id": 149,
       "created_at": "2026-12-04T05:55:07.970445+00:00"
+    },
+    {
+      "id": "af3ea6e1cafde767",
+      "status": "pending",
+      "source": "Хабр — Умный дом",
+      "title": "Ввод в систему «Умный дом» модуля GSM. Часть 2",
+      "url": "https://habr.com/ru/articles/1115488",
+      "text": "<b>Ввод в систему «Умный дом» модуля GSM. Часть 2</b>\n\nПродолжаю публикацию опыта использования дешевого GSM модема для моего умного дома. Теперь я его применил для пакетной передачи данных с брокером MQTT, оставив функцию SMS модема в качестве резервной. Читать далее\n\nИсточник: Хабр — Умный дом\n<a href=\"https://habr.com/ru/articles/1115488\">Читать полностью</a>",
+      "image_url": "https://habrastorage.org/extt/84/64/ce/8464ce462e045ac62f5211decbfdd271.jpeg",
+      "photo_file_id": "AgACAgIAAyEGAAMBB811RAADmGsS0gbppeO46b9NfzFC3pUv2N1-AAI4J2sb8viZSJv4i_DeF73TAQADAgADeAADPQQ",
+      "review_message_id": 152,
+      "created_at": "2026-12-04T14:45:26.342782+00:00"
+    },
+    {
+      "id": "68805309e95f65dc",
+      "status": "pending",
+      "source": "Ferra — технологии",
+      "title": "На заводе самолетов SJ-100 внедрят ИИ для контроля безопасности работников",
+      "url": "https://www.ferra.ru/news/techlife/na-zavode-samoletov-sj-100-vnedryat-ii-dlya-kontrolya-bezopasnosti-rabotnikov-03-12-2026.htm",
+      "text": "<b>На заводе самолетов SJ-100 внедрят ИИ для контроля безопасности работников</b>\n\nПАО «Яковлев», входящее в госкорпорацию Ростех, начало внедрение системы видеоаналитики NtechLab на производственной площадке в Комсомольске-на-Амуре. Там собирают самолеты SJ-100. Решение на основе искусственного интеллекта (ИИ) предназначено для контроля соблюдения требований безопасности труда.\n\nИсточник: Ferra — технологии\n<a href=\"https://www.ferra.ru/news/techlife/na-zavode-samoletov-sj-100-vnedryat-ii-dlya-kontrolya-bezopasnosti-rabotnikov-03-12-2026.htm\">Читать полностью</a>",
+      "image_url": "https://www.ferra.ru/imgs/2026/12/03/16/7026358/882512078661097b6ca92d64af871eaa3671d3e0.jpg",
+      "photo_file_id": "AgACAgIAAyEGAAMBB811RAADmWsS0gdwXD7HuCkIUK8F-VSTz_BwAAI5J2sb8viZSJWKDr1ak-voAQADAgADeQADPQQ",
+      "review_message_id": 153,
+      "created_at": "2026-12-04T14:45:27.364350+00:00"
     }
   ]
 }

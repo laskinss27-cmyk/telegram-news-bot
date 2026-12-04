@@ -558,6 +558,18 @@
       "url": "https://habr.com/ru/companies/sminex_developer/articles/1115226",
       "title": "Пять архитектурных развилок: разбор сервиса распознавания номеров на паркинге",
       "posted_at": "2026-12-04T05:55:07.971710+00:00"
+    },
+    {
+      "key": "af3ea6e1cafde76792b231db4c95d62b7529fc5ac944ad82a45db91d1ddaad6c",
+      "url": "https://habr.com/ru/articles/1115488",
+      "title": "Ввод в систему «Умный дом» модуля GSM. Часть 2",
+      "posted_at": "2026-12-04T14:45:26.344380+00:00"
+    },
+    {
+      "key": "68805309e95f65dc8f84c9c560df092902fb42bc28a191d1a0ee8b5ddefff465",
+      "url": "https://www.ferra.ru/news/techlife/na-zavode-samoletov-sj-100-vnedryat-ii-dlya-kontrolya-bezopasnosti-rabotnikov-03-12-2026.htm",
+      "title": "На заводе самолетов SJ-100 внедрят ИИ для контроля безопасности работников",
+      "posted_at": "2026-12-04T14:45:27.366135+00:00"
     }
   ]
 }
