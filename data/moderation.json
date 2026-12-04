@@ -1082,6 +1082,18 @@
       "photo_file_id": "AgACAgIAAyEGAAMBB811RAADlGsPnWWn696voN8HwItcjahmvV0KAAK6IWsb9H2ASBOdo8hLxlzzAQADAgADdwADPQQ",
       "review_message_id": 148,
       "created_at": "2026-12-02T04:24:05.390276+00:00"
+    },
+    {
+      "id": "babc382b20b531f8",
+      "status": "pending",
+      "source": "Хабр — Умный дом",
+      "title": "Пять архитектурных развилок: разбор сервиса распознавания номеров на паркинге",
+      "url": "https://habr.com/ru/companies/sminex_developer/articles/1115226",
+      "text": "<b>Пять архитектурных развилок: разбор сервиса распознавания номеров на паркинге</b>\n\nПод выражением умный дом многие понимают набор технологичных устройств. Для девелопера это внедрение цифровой системы сервисов, которые работают бесшовно и повышают комфорт пользователей. За каждым таким решением — работа целой команды, передовой стек и часы разработки и тестирования. Меня зовут Максим, я архитектор систем умного многоквартирного дома в Sminex.\n\nИсточник: Хабр — Умный дом\n<a href=\"https://habr.com/ru/companies/sminex_developer/articles/1115226\">Читать полностью</a>",
+      "image_url": "https://habr.com/share/publication/1115226/972d738af24cc7508dd53381e60132bb/",
+      "photo_file_id": "AgACAgIAAyEGAAMBB811RAADlWsSVbsglInogTv8yjm5S5LqxtGaAAJ9JWsb8viRSLynLdDscnlSAQADAgADeQADPQQ",
+      "review_message_id": 149,
+      "created_at": "2026-12-04T05:55:07.970445+00:00"
     }
   ]
 }
