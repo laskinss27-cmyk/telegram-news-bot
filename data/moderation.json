@@ -1118,6 +1118,30 @@
       "photo_file_id": "AgACAgIAAyEGAAMBB811RAADmWsS0gdwXD7HuCkIUK8F-VSTz_BwAAI5J2sb8viZSJWKDr1ak-voAQADAgADeQADPQQ",
       "review_message_id": 153,
       "created_at": "2026-12-04T14:45:27.364350+00:00"
+    },
+    {
+      "id": "5a133924421c7cff",
+      "status": "pending",
+      "source": "Хабр — Умный дом",
+      "title": "Телефон, Умный дом и журнал здоровья. Сбор, распознавание и передача медицинских показаний в УД",
+      "url": "https://habr.com/ru/articles/1114208",
+      "text": "<b>Телефон, Умный дом и журнал здоровья. Сбор, распознавание и передача медицинских показаний в УД</b>\n\nВ этой статье речь пойдёт о довольно простом решении для сбора показаний с бытовых медицинских приборов (тонометр, глюкометр и прочее): распознавании, хранении с помощью простого смартфона и передаче их на сервер УД. В сентябре 2026, в наших краях (РБ) появилась в продаже система мульти-мониторинга «3 в 1» Microlife Multiplex BGM700. Больше всего, на тот момент, меня интересовал один свой показатель - уровень мочевой кислоты в крови.\n\nИсточник: Хабр — Умный дом\n<a href=\"https://habr.com/ru/articles/1114208\">Читать полностью</a>",
+      "image_url": "https://habrastorage.org/extt/f3/94/06/f394066816217b96a8f4fe9a9da54ec9.jpg",
+      "photo_file_id": "AgACAgIAAyEGAAMBB811RAADmmsUHSf4EGaqIzsaR2ZaFab3hqYlAALzJ2sbc1GhSCSfjZFdZwOfAQADAgADeQADPQQ",
+      "review_message_id": 154,
+      "created_at": "2026-12-05T14:18:15.714463+00:00"
+    },
+    {
+      "id": "99214e05c63f5f77",
+      "status": "pending",
+      "source": "Хабр — Умный дом",
+      "title": "Прозрачный оверлей на LG webOS",
+      "url": "https://habr.com/ru/articles/1116268",
+      "text": "<b>Прозрачный оверлей на LG webOS</b>\n\nВ прошлой статье я рассказывал, как вывести камеру поверх эфира на Android TV — там достаточно приложения с правом SYSTEM_ALERT_WINDOW. С LG на webOS такого фокуса не выходило: система закрыта, а PiP для сторонних приложений не предусмотрен. Спустя два с лишним года я всё-таки довёл это до рабочего состояния (пришлось купить новый тв 😅)— и заодно до интеграции для Home Assistant, которая ставится в пару кликов. Читать далее\n\nИсточник: Хабр — Умный дом\n<a href=\"https://habr.com/ru/articles/1116268\">Читать полностью</a>",
+      "image_url": "https://habrastorage.org/extt/2b/52/7b/2b527b247c71da293ec9f29814280eef.png",
+      "photo_file_id": "AgACAgIAAyEGAAMBB811RAADm2sUHStDZKoMBstZ9vBJB5E-rzicAAL0J2sbc1GhSJrxq2uAgeiAAQADAgADeAADPQQ",
+      "review_message_id": 155,
+      "created_at": "2026-12-05T14:18:19.341138+00:00"
     }
   ]
 }
