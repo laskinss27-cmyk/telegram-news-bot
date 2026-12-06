@@ -1142,6 +1142,18 @@
       "photo_file_id": "AgACAgIAAyEGAAMBB811RAADm2sUHStDZKoMBstZ9vBJB5E-rzicAAL0J2sbc1GhSJrxq2uAgeiAAQADAgADeAADPQQ",
       "review_message_id": 155,
       "created_at": "2026-12-05T14:18:19.341138+00:00"
+    },
+    {
+      "id": "5c31bfddcccbe978",
+      "status": "pending",
+      "source": "Хабр — Умный дом",
+      "title": "Как я с агентом поднял Wi-Fi со 116 до 501 Мбит/с и заодно нашёл офлайн-насосы в умном доме",
+      "url": "https://habr.com/ru/articles/1116482",
+      "text": "<b>Как я с агентом поднял Wi-Fi со 116 до 501 Мбит/с и заодно нашёл офлайн-насосы в умном доме</b>\n\nДом в Краснодаре зимой пустует. Отопление в нём управляется только через облако, а два насоса — скважинный и тёплого пола — перестали отвечать на команды. Уведомления об их офлайне в приложении оказались выключены у обоих — единственные два устройства во всём доме из двадцати двух, где уведомление не работало. Нашёл я это, когда чинил совсем другое — Wi-Fi в квартире, в которой я живу постоянно. Разгон телевизора Xiaomi подтолкнул проверить, на чём ещё в доме держится «работает же».\n\nИсточник: Хабр — Умный дом\n<a href=\"https://habr.com/ru/articles/1116482\">Читать полностью</a>",
+      "image_url": "https://habrastorage.org/extt/15/1f/1c/151f1c24daefcf94cd8ad101f4aff28e.jpg",
+      "photo_file_id": "AgACAgIAAyEGAAMBB811RAADnGsVYggPrhRwn1XFaD1ZzpA_aHTkAAJrImsbc1GpSCwxTFgEFvzkAQADAgADdwADPQQ",
+      "review_message_id": 156,
+      "created_at": "2026-12-06T13:24:24.651290+00:00"
     }
   ]
 }
