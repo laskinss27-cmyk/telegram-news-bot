@@ -1154,6 +1154,18 @@
       "photo_file_id": "AgACAgIAAyEGAAMBB811RAADnGsVYggPrhRwn1XFaD1ZzpA_aHTkAAJrImsbc1GpSCwxTFgEFvzkAQADAgADdwADPQQ",
       "review_message_id": 156,
       "created_at": "2026-12-06T13:24:24.651290+00:00"
+    },
+    {
+      "id": "5305526bab737945",
+      "status": "pending",
+      "source": "Хабр — Умный дом",
+      "title": "Homescript управляет умным домом подходящим для разработчиков образом",
+      "url": "https://habr.com/ru/articles/1116700",
+      "text": "<b>Homescript управляет умным домом подходящим для разработчиков образом</b>\n\nHomescript — это сервер автоматизации умного дома на Go. Автоматизации в нём — обычные Lua-скрипты, разложенные по папкам: путь к файлу и есть условие срабатывания. Сервер работает с любыми устройствами через MQTT (Zigbee2MQTT, Frigate, устройства с Home Assistant MQTT Discovery), представляет собой один бинарник и запускается в Docker (или без него) на Raspberry Pi.\n\nИсточник: Хабр — Умный дом\n<a href=\"https://habr.com/ru/articles/1116700\">Читать полностью</a>",
+      "image_url": "https://habrastorage.org/extt/4c/4e/b9/4c4eb9a3fd18f884d63f0249bea6bc50.jpg",
+      "photo_file_id": "AgACAgIAAyEGAAMBB811RAADnWsWzKbt06L8LjY46rvmdn7nV4g8AALeI2sbxym4SOF8zMxY5ycFAQADAgADdwADPQQ",
+      "review_message_id": 157,
+      "created_at": "2026-12-07T15:11:34.484875+00:00"
     }
   ]
 }
