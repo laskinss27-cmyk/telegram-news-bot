@@ -1178,6 +1178,18 @@
       "photo_file_id": "AgACAgIAAyEGAAMBB811RAADnmsYMpFY0ezoNWSlS_BmzDdO0I0RAAJsJWsb6LfJSAgSWkEifAasAQADAgADdwADPQQ",
       "review_message_id": 158,
       "created_at": "2026-12-08T16:38:41.334580+00:00"
+    },
+    {
+      "id": "fe5f2a0a42dff661",
+      "status": "pending",
+      "source": "Хабр — Умный дом",
+      "title": "Всемирная история умного дома. Банк тут ни при чём",
+      "url": "https://habr.com/ru/articles/1117686",
+      "text": "<b>Всемирная история умного дома. Банк тут ни при чём</b>\n\nТысячи лет семейная жизнь двигала технический прогресс от первобытной пещеры до дома с искусственным интеллектом. Семь сцен, семь эпох, семь технических достижений и одна проблема, которую никак не удаётся решить. Осторожно: после прочтения вы будете прислушиваться к своей жене, если она у вас есть. Читать далее\n\nИсточник: Хабр — Умный дом\n<a href=\"https://habr.com/ru/articles/1117686\">Читать полностью</a>",
+      "image_url": "https://habrastorage.org/extt/b5/4a/14/b54a14b062cf2e1a66e8568957eb3c53.png",
+      "photo_file_id": "AgACAgIAAyEGAAMBB811RAADn2sYvfrlkBfLR-Jcp4LWPWykqvJkAALgJ2sb6LfJSI8BQvg67c2nAQADAgADeAADPQQ",
+      "review_message_id": 159,
+      "created_at": "2026-12-09T02:33:30.644022+00:00"
     }
   ]
 }
